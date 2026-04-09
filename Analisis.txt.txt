@@ -1,0 +1,6 @@
+primero se presiona en el boton de crear, despues se ingresan los datos, seguidamente se puede notar como las validaciones estan activas
+mientras que se puede apreciar de mejor manera al ver que aparece el boton guardar, o tambien se puede ver al editar el boock, se puede editar siempre y cuando cumpla con las reglas de validacion 
+
+los datos son capturados por medio de un metodo, el cual al
+
+clayaldaz@uta.edu.ec
